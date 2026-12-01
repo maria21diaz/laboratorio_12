@@ -2,7 +2,7 @@
 
 **Trabajo individual**
 
-Nombre y apellido: 
+Nombre y apellido: Maria Jose Diaz
 
 ## Objetivo
 Ampliar el sistema de biblioteca realizado en el prelaboratorio, implementar una segunda relación entre clases en archivos separados, depurar fallos y crear pruebas automatizadas con pytest.
